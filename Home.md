@@ -1,1 +1,1 @@
-Hi I'm gay.
+This is George's Space. I will not abuse my powers for evil.
